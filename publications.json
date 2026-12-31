@@ -1,0 +1,1790 @@
+{
+  "author_id": "A5088800206",
+  "source": "OpenAlex",
+  "count": 92,
+  "works": [
+    {
+      "id": "https://openalex.org/W7237345864",
+      "title": "Dynamic erosion mechanism and quantitative prediction model for latent damage in comb-shaped banana (Musa ABB Pisang Awak) fruit clusters",
+      "doi": "https://doi.org/10.1016/j.compag.2026.112727",
+      "date": "2026-11-21",
+      "year": 2026,
+      "type": "article",
+      "journal": "Computers and Electronics in Agriculture",
+      "source_type": "journal",
+      "authors": [
+        "Jie Guo",
+        "Zhou Yang",
+        "Xueqiong Guo",
+        "Xiongzhe Han",
+        "Jieli Duan",
+        "Xirui Zhang",
+        "Xia S",
+        "Yong He"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W7213941514",
+      "title": "Non-Destructive Classification of Apple Watercore Severity Levels Using Near-Infrared Hyperspectral Imaging",
+      "doi": "https://doi.org/10.3390/agriculture16182002",
+      "date": "2026-09-18",
+      "year": 2026,
+      "type": "article",
+      "journal": "Agriculture",
+      "source_type": "journal",
+      "authors": [
+        "Siyu Wang",
+        "Xu Li",
+        "Xiongzhe Han",
+        "Tuanjie Li",
+        "Zhao Zhang",
+        "Xuping Feng",
+        "Bin Guo"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W7164361160",
+      "title": "Autonomous navigation and dynamic obstacle avoidance for an agricultural mobile ground control point",
+      "doi": "https://doi.org/10.1117/12.3107728",
+      "date": "2026-06-11",
+      "year": 2026,
+      "type": "conference-abstract",
+      "journal": "Autonomous Air and Ground Sensing Systems for Agricultural Optimization and Phenotyping",
+      "source_type": "conference",
+      "authors": [
+        "Moeen Ul Islam",
+        "Dong Chen",
+        "J. Alex Thomasson",
+        "Xiongzhe Han"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W7162446834",
+      "title": "Prediction, generation, and propagation of banana (Musa spp.) latent damage based on dynamic finite element method and multi-objective optimization method",
+      "doi": "https://doi.org/10.1016/j.postharvbio.2026.114475",
+      "date": "2026-05-26",
+      "year": 2026,
+      "type": "article",
+      "journal": "Postharvest Biology and Technology",
+      "source_type": "journal",
+      "authors": [
+        "Jie Guo",
+        "Zhou Yang",
+        "Xueqiong Guo",
+        "Xiongzhe Han",
+        "Jieli Duan",
+        "Xirui Zhang",
+        "Yong He"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W7160314097",
+      "title": "Optimal packaging strategy and its effect on mechanical damage resistance of bananas in storage and transportation",
+      "doi": "https://doi.org/10.1016/j.foodcont.2026.112275",
+      "date": "2026-05-02",
+      "year": 2026,
+      "type": "article",
+      "journal": "Food Control",
+      "source_type": "journal",
+      "authors": [
+        "Jie Guo",
+        "Zhou Yang",
+        "Xueqiong Guo",
+        "Xiongzhe Han",
+        "Xirui Zhang",
+        "Jieli Duan",
+        "Yong He"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W7161116361",
+      "title": "Research on Potato Eye Detection Method Based on Improved RT-DETR",
+      "doi": "https://doi.org/10.1109/icaace69793.2026.11509047",
+      "date": "2026-03-20",
+      "year": 2026,
+      "type": "conference-paper",
+      "journal": "International Conference on Advanced Algorithms and Control Engineering (ICAACE)",
+      "source_type": "conference",
+      "authors": [
+        "Meixi Pei",
+        "Sheraliev Mukhiddin Shuhratjon ugli",
+        "Xu Mao",
+        "Da Wang",
+        "Xiongzhe Han"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W7161109160",
+      "title": "Potato Miss-Seeding and Double-Seeding Detection Method Based on Machine Vision",
+      "doi": "https://doi.org/10.1109/icaace69793.2026.11508723",
+      "date": "2026-03-20",
+      "year": 2026,
+      "type": "conference-paper",
+      "journal": "International Conference on Advanced Algorithms and Control Engineering (ICAACE)",
+      "source_type": "conference",
+      "authors": [
+        "Chengyu Yang",
+        "Sheraliev Mukhiddin Shuhratjon ugli",
+        "Xu Mao",
+        "Da Wang",
+        "Xiongzhe Han"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W7138948212",
+      "title": "Low-loss and sustainable design for packaging, storage, and transportation of fresh bananas for post-harvest and cold chain logistics: Optimizing packaging structure, stacking mode, enhancing damage resistance, and logistics chain sustainability",
+      "doi": "https://doi.org/10.1016/j.fpsl.2026.101737",
+      "date": "2026-03-18",
+      "year": 2026,
+      "type": "article",
+      "journal": "Food Packaging and Shelf Life",
+      "source_type": "journal",
+      "authors": [
+        "Jie Guo",
+        "Zhou Yang",
+        "Xueqiong Guo",
+        "Xiongzhe Han",
+        "Jiangao Qiu",
+        "Ronglei Pan",
+        "Jieli Duan",
+        "Xirui Zhang",
+        "Yong He"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W7154349169",
+      "title": "Multi-source Fusion with Texture-Moisture Correction for Grassland Aboveground Biomass Estimation in Northern Chinese Multi-gradient Grasslands",
+      "doi": "https://doi.org/10.2139/ssrn.6574332",
+      "date": "2026-01-01",
+      "year": 2026,
+      "type": "preprint",
+      "journal": "SSRN Electronic Journal",
+      "source_type": "repository",
+      "authors": [
+        "Mengyuan Lu",
+        "Gang Zhao",
+        "Jianxi Huang",
+        "Xiongzhe Han",
+        "Xiaoping Xin",
+        "Tianyi Wang"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W4414748550",
+      "title": "Performance Evaluation of a UAV-Based Graded Precision Spraying System: Analysis of Spray Accuracy, Response Errors, and Field Efficacy",
+      "doi": "https://doi.org/10.3390/agriculture15192070",
+      "date": "2025-10-02",
+      "year": 2025,
+      "type": "article",
+      "journal": "Agriculture",
+      "source_type": "journal",
+      "authors": [
+        "Yang Lyu",
+        "Seung-Hwa Yu",
+        "Chun-Gu Lee",
+        "Pingan Wang",
+        "Yeong-Ho Kang",
+        "Dae-Hyun Lee",
+        "Xiongzhe Han"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W4414069204",
+      "title": "LiDAR-IMU Sensor Fusion-Based SLAM for Enhanced Autonomous Navigation in Orchards",
+      "doi": "https://doi.org/10.3390/agriculture15171899",
+      "date": "2025-09-07",
+      "year": 2025,
+      "type": "article",
+      "journal": "Agriculture",
+      "source_type": "journal",
+      "authors": [
+        "Seulgi Choi",
+        "Xiongzhe Han",
+        "Eunha Chang",
+        "Haet-Nim Jeong"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W4413941309",
+      "title": "Development of a Real-Time Crop Edge Detection Algorithm Based on Laser Scanner for Autonomous Combine Harvesters",
+      "doi": "https://doi.org/10.1007/s42853-025-00272-1",
+      "date": "2025-08-01",
+      "year": 2025,
+      "type": "article",
+      "journal": "Journal of Biosystems Engineering",
+      "source_type": "journal",
+      "authors": [
+        "Chan-Woo Jeon",
+        "Yong‐Hyun Kim",
+        "Hak-Jin Kim",
+        "Xiongzhe Han",
+        "Junghun Kim",
+        "Heechang Moon"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W4412804073",
+      "title": "Enhancing precision agriculture with advanced variable-rate spraying and autonomous vehicles: A comprehensive review",
+      "doi": "https://doi.org/10.1016/j.compag.2025.110812",
+      "date": "2025-07-28",
+      "year": 2025,
+      "type": "article",
+      "journal": "Computers and Electronics in Agriculture",
+      "source_type": "journal",
+      "authors": [
+        "Imran Hussain",
+        "Xiongzhe Han",
+        "Zhao Zhang",
+        "Xu Mao",
+        "Jie Guo"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W4412631118",
+      "title": "Performance Evaluation of Robotic Harvester with Integrated Real-Time Perception and Path Planning for Dwarf Hedge-Planted Apple Orchard",
+      "doi": "https://doi.org/10.3390/agriculture15151593",
+      "date": "2025-07-24",
+      "year": 2025,
+      "type": "article",
+      "journal": "Agriculture",
+      "source_type": "journal",
+      "authors": [
+        "Tantan Jin",
+        "Xiongzhe Han",
+        "Pingan Wang",
+        "Yang Lyu",
+        "Eunha Chang",
+        "Haet-Nim Jeong",
+        "Lirong Xiang"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W4415378076",
+      "title": "Non-Destructive Testing of Metal Contaminants in Wheat Using Confocal Microwave Imaging",
+      "doi": "https://doi.org/10.1109/spawda68082.2025.11203478",
+      "date": "2025-07-21",
+      "year": 2025,
+      "type": "conference-paper",
+      "journal": "Symposium on Piezoelectricity, Acoustic Waves and Device Applications",
+      "source_type": "conference",
+      "authors": [
+        "Hao Huang",
+        "Xu Mao",
+        "Sisi Zhou",
+        "G G Fozilov",
+        "K D Astanakulov",
+        "Xiongzhe Han"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W4412162437",
+      "title": "Unmanned Aerial Vehicle-Based RGB Imaging and Lightweight Deep Learning for Downy Mildew Detection in Kimchi Cabbage",
+      "doi": "https://doi.org/10.3390/rs17142388",
+      "date": "2025-07-10",
+      "year": 2025,
+      "type": "article",
+      "journal": "Remote Sensing",
+      "source_type": "journal",
+      "authors": [
+        "Yang Lyu",
+        "Xiongzhe Han",
+        "Pingan Wang",
+        "Jae-Uk Shin",
+        "Min-Woong Ju"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W4410071188",
+      "title": "One-Dimensional Convolutional Neural Network for Automated Kimchi Cabbage Downy Mildew Detection Using Aerial Hyperspectral Images",
+      "doi": "https://doi.org/10.3390/rs17091626",
+      "date": "2025-05-03",
+      "year": 2025,
+      "type": "article",
+      "journal": "Remote Sensing",
+      "source_type": "journal",
+      "authors": [
+        "Yang Lyu",
+        "Lukas Wiku Kuswidiyanto",
+        "Pingan Wang",
+        "Hyun Ho Noh",
+        "Hee–Young Jung",
+        "Xiongzhe Han"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W4409503494",
+      "title": "Stereo Visual Odometry and Real-Time Appearance-Based SLAM for Mapping and Localization in Indoor and Outdoor Orchard Environments",
+      "doi": "https://doi.org/10.3390/agriculture15080872",
+      "date": "2025-04-16",
+      "year": 2025,
+      "type": "article",
+      "journal": "Agriculture",
+      "source_type": "journal",
+      "authors": [
+        "Imran Hussain",
+        "Xiongzhe Han",
+        "Jong-Woo Ha"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W4409473805",
+      "title": "IoT-Based Precision Litchi Tracking and Counting Method Using Gated Metrics",
+      "doi": "https://doi.org/10.1109/jiot.2025.3561130",
+      "date": "2025-04-15",
+      "year": 2025,
+      "type": "article",
+      "journal": "IEEE Internet of Things Journal",
+      "source_type": "journal",
+      "authors": [
+        "Jianqiang Lu",
+        "Guoqing Bao",
+        "Xiaoling Deng",
+        "Xiongzhe Han",
+        "Yubin Lan",
+        "Haiwei Wu"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W4409434106",
+      "title": "Development and Field Evaluation of a Radial Large‐Stroke Adaptive End‐Effector for Continuous Robotic Harvesting of Banana Fruits at Different Stalk Diameters",
+      "doi": "https://doi.org/10.1002/rob.22563",
+      "date": "2025-04-14",
+      "year": 2025,
+      "type": "article",
+      "journal": "Journal of Field Robotics",
+      "source_type": "journal",
+      "authors": [
+        "Jie Guo",
+        "Zhou Yang",
+        "Yufei Liu",
+        "Xiongzhe Han",
+        "Zichen Huang",
+        "Wenkai Zhang",
+        "Jieli Duan",
+        "Yong He"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W4409332599",
+      "title": "Comparative Analysis of CNN-Based Semantic Segmentation for Apple Tree Canopy Size Recognition in Automated Variable-Rate Spraying",
+      "doi": "https://doi.org/10.3390/agriculture15070789",
+      "date": "2025-04-06",
+      "year": 2025,
+      "type": "article",
+      "journal": "Agriculture",
+      "source_type": "journal",
+      "authors": [
+        "Tantan Jin",
+        "Su Min Kang",
+        "Nicole Hee-Yeon Kim",
+        "Hye Ryeong Kim",
+        "Xiongzhe Han"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W4408323651",
+      "title": "Fusion of Multisensor and Multitemporal Data for Early Diagnosis of Litchi Downy Blight Disease",
+      "doi": "https://doi.org/10.1109/jsen.2025.3532312",
+      "date": "2025-03-11",
+      "year": 2025,
+      "type": "article",
+      "journal": "IEEE Sensors Journal",
+      "source_type": "journal",
+      "authors": [
+        "Jianqiang Lu",
+        "Jiewei Huang",
+        "Xiongzhe Han",
+        "Weixing Wang",
+        "Yubin Lan",
+        "Haiyang Tong"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W4406278194",
+      "title": "Enhanced deep learning model for apple detection, localization, and counting in complex orchards for robotic arm-based harvesting",
+      "doi": "https://doi.org/10.1016/j.atech.2025.100784",
+      "date": "2025-01-11",
+      "year": 2025,
+      "type": "article",
+      "journal": "Smart Agricultural Technology",
+      "source_type": "journal",
+      "authors": [
+        "Tantan Jin",
+        "Xiongzhe Han",
+        "Pingan Wang",
+        "Zhao Zhang",
+        "Jie Guo",
+        "Fan Ding"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W4405059732",
+      "title": "Development of an automatic beehive transporting system based on YOLO and DeepSORT algorithms",
+      "doi": "https://doi.org/10.1016/j.compag.2024.109749",
+      "date": "2024-12-05",
+      "year": 2024,
+      "type": "article",
+      "journal": "Computers and Electronics in Agriculture",
+      "source_type": "journal",
+      "authors": [
+        "Pingan Wang",
+        "Subae Kim",
+        "Xiongzhe Han"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W4404474264",
+      "title": "Reduction of pesticide dosage and off‐target drift with enhanced control efficacy in unmanned aerial vehicle‐based application using lecithin adjuvants",
+      "doi": "https://doi.org/10.1002/ps.8551",
+      "date": "2024-11-18",
+      "year": 2024,
+      "type": "article",
+      "journal": "Pest Management Science",
+      "source_type": "journal",
+      "authors": [
+        "Jae‐Woon Baek",
+        "Hye‐Ran Eun",
+        "So‐Hee Kim",
+        "Yoon-Hee Lee",
+        "Mun‐Ju Jeong",
+        "Xiongzhe Han",
+        "Yi‐Gi Min",
+        "Hyun Ho Noh",
+        "Yongho Shin"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W4404324898",
+      "title": "Coverage Estimation of Droplets Sprayed on Water-Sensitive Papers Based on Domain-Adaptive Segmentation",
+      "doi": "https://doi.org/10.3390/drones8110670",
+      "date": "2024-11-13",
+      "year": 2024,
+      "type": "article",
+      "journal": "Drones",
+      "source_type": "journal",
+      "authors": [
+        "Dae-Hyun Lee",
+        "Baek-Gyeom Seong",
+        "Seung-Yun Baek",
+        "Chun-Gu Lee",
+        "Yeong-Ho Kang",
+        "Xiongzhe Han",
+        "Seung-Hwa Yu"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W4403896365",
+      "title": "Dynamic finite element simulation of the collision behavior and multi-parameter quantitative characterization of the damage degree of banana fruit in the post-harvest operations",
+      "doi": "https://doi.org/10.1016/j.postharvbio.2024.113284",
+      "date": "2024-10-30",
+      "year": 2024,
+      "type": "article",
+      "journal": "Postharvest Biology and Technology",
+      "source_type": "journal",
+      "authors": [
+        "Jie Guo",
+        "Zhou Yang",
+        "Manoj Karkee",
+        "Xiongzhe Han",
+        "Jieli Duan",
+        "Yong He"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W4403348969",
+      "title": "Development of an autonomous drone spraying control system based on the coefficient of variation of spray distribution",
+      "doi": "https://doi.org/10.1016/j.compag.2024.109529",
+      "date": "2024-10-12",
+      "year": 2024,
+      "type": "article",
+      "journal": "Computers and Electronics in Agriculture",
+      "source_type": "journal",
+      "authors": [
+        "Pingan Wang",
+        "Adhitya Saiful Hanif",
+        "Seung-Hwa Yu",
+        "Chun-Gu Lee",
+        "Yeong Ho Kang",
+        "Dae-Hyun Lee",
+        "Xiongzhe Han"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W4400969533",
+      "title": "Development of a comprehensive fatigue detection model for beekeeping activities based on deep learning and EEG signals",
+      "doi": "https://doi.org/10.1016/j.compag.2024.109265",
+      "date": "2024-07-25",
+      "year": 2024,
+      "type": "article",
+      "journal": "Computers and Electronics in Agriculture",
+      "source_type": "journal",
+      "authors": [
+        "Pingan Wang",
+        "Ju-Seok Nam",
+        "Xiongzhe Han"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W4394946636",
+      "title": "Robotic arms in precision agriculture: A comprehensive review of the technologies, applications, challenges, and future prospects",
+      "doi": "https://doi.org/10.1016/j.compag.2024.108938",
+      "date": "2024-04-18",
+      "year": 2024,
+      "type": "article",
+      "journal": "Computers and Electronics in Agriculture",
+      "source_type": "journal",
+      "authors": [
+        "Tantan Jin",
+        "Xiongzhe Han"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W4393909818",
+      "title": "Seeding detection and distribution evaluation using the developed automatic maize seeding machine",
+      "doi": "https://doi.org/10.1016/j.compag.2024.108872",
+      "date": "2024-04-03",
+      "year": 2024,
+      "type": "article",
+      "journal": "Computers and Electronics in Agriculture",
+      "source_type": "journal",
+      "authors": [
+        "Yunxia Li",
+        "Zhao Zhang",
+        "Afshin Azizi",
+        "Muhammad Hilal Kabir",
+        "Cannayen Igathinathane",
+        "Xiqing Wang",
+        "Muhammad Naveed Tahir",
+        "Xiongzhe Han",
+        "Man Zhang"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W4392875618",
+      "title": "Advancements in variable rate spraying for precise spray requirements in precision agriculture using Unmanned aerial spraying Systems: A review",
+      "doi": "https://doi.org/10.1016/j.compag.2024.108841",
+      "date": "2024-03-16",
+      "year": 2024,
+      "type": "review",
+      "journal": "Computers and Electronics in Agriculture",
+      "source_type": "journal",
+      "authors": [
+        "Abbas Taseer",
+        "Xiongzhe Han"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W4390646557",
+      "title": "High-accuracy infrared thermography of cotton canopy temperature by unmanned aerial systems (UAS): Evaluating in-season prediction of yield",
+      "doi": "https://doi.org/10.1016/j.atech.2023.100393",
+      "date": "2024-01-06",
+      "year": 2024,
+      "type": "article",
+      "journal": "Smart Agricultural Technology",
+      "source_type": "journal",
+      "authors": [
+        "Jeffrey Siegfried",
+        "Nithya Rajan",
+        "Curtis B. Adams",
+        "Haly L. Neely",
+        "Steve Hague",
+        "Robert G. Hardin",
+        "Ronnie W. Schnell",
+        "Xiongzhe Han",
+        "J. Alex Thomasson"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W4390894218",
+      "title": "Residual Distribution of Spraying Pesticide According to Growth Stage of Pepper with Unmanned Aerial Vehicle",
+      "doi": "https://doi.org/10.7585/kjps.2023.27.4.382",
+      "date": "2023-12-31",
+      "year": 2023,
+      "type": "article",
+      "journal": "The Korean Journal of Pesticide Science",
+      "source_type": "journal",
+      "authors": [
+        "Chang Jo Kim",
+        "Xiu Yuan",
+        "Min Kim",
+        "Hee-Young Jung",
+        "Hae-Yuck Jung",
+        "Yongho Shin",
+        "Xiongzhe Han",
+        "Yi‐Gi Min",
+        "Se-Woon Hong",
+        "Kee-Sung Kyung",
+        "Kyeong-Ae Son",
+        "Won Tae Jeong",
+        "Sang-Hyeob Lee",
+        "Hyun Ho Noh"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W4389130625",
+      "title": "Detection of Black Spot Disease on Kimchi Cabbage Using Hyperspectral Imaging and Machine Learning Techniques",
+      "doi": "https://doi.org/10.3390/agriculture13122215",
+      "date": "2023-11-29",
+      "year": 2023,
+      "type": "article",
+      "journal": "Agriculture",
+      "source_type": "journal",
+      "authors": [
+        "Lukas Wiku Kuswidiyanto",
+        "Dong Eok Kim",
+        "Teng Fu",
+        "Kyoung Su Kim",
+        "Xiongzhe Han"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W4387849428",
+      "title": "Infield corn kernel detection using image processing, machine learning, and deep learning methodologies under natural lighting",
+      "doi": "https://doi.org/10.1016/j.eswa.2023.122278",
+      "date": "2023-10-21",
+      "year": 2023,
+      "type": "article",
+      "journal": "Expert Systems with Applications",
+      "source_type": "journal",
+      "authors": [
+        "Xiaohang Liu",
+        "Zhao Zhang",
+        "Cannayen Igathinathane",
+        "Paulo Flores",
+        "Man Zhang",
+        "Han Li",
+        "Xiongzhe Han",
+        "Tuan Minh Ha",
+        "Yiannis G. Ampatzidis",
+        "Hak-Jin Kim"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W4387533848",
+      "title": "Airborne hyperspectral imaging for early diagnosis of kimchi cabbage downy mildew using 3D-ResNet and leaf segmentation",
+      "doi": "https://doi.org/10.1016/j.compag.2023.108312",
+      "date": "2023-10-11",
+      "year": 2023,
+      "type": "article",
+      "journal": "Computers and Electronics in Agriculture",
+      "source_type": "journal",
+      "authors": [
+        "Lukas Wiku Kuswidiyanto",
+        "Pingan Wang",
+        "Hyun Ho Noh",
+        "Hee–Young Jung",
+        "Dae-Hyun Jung",
+        "Xiongzhe Han"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W4387125959",
+      "title": "Comprehensive wheat lodging detection after initial lodging using UAV RGB images",
+      "doi": "https://doi.org/10.1016/j.eswa.2023.121788",
+      "date": "2023-09-28",
+      "year": 2023,
+      "type": "article",
+      "journal": "Expert Systems with Applications",
+      "source_type": "journal",
+      "authors": [
+        "Afshin Azizi",
+        "Zhao Zhang",
+        "Zhaoyu Rui",
+        "Yunxi Li",
+        "Cannayen Igathinathane",
+        "Paulo Flores",
+        "Jithin Jose Mathew",
+        "Alireza Pourreza",
+        "Xiongzhe Han",
+        "Man Zhang"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W4386717097",
+      "title": "Uncrewed aerial vehicle radiometric calibration: A comparison of autoexposure and fixed‐exposure images",
+      "doi": "https://doi.org/10.1002/ppj2.20082",
+      "date": "2023-09-13",
+      "year": 2023,
+      "type": "article",
+      "journal": "The Plant Phenome Journal",
+      "source_type": "journal",
+      "authors": [
+        "G. Cody Bagnall",
+        "John Alex Thomasson",
+        "Chenghai Yang",
+        "Tianyi Wang",
+        "Xiongzhe Han",
+        "Chao Sima",
+        "Anjin Chang"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W4399869935",
+      "title": "Analysis of spraying performance of agricultural drones according to flight conditions",
+      "doi": "https://doi.org/10.7744/kjoas.500312",
+      "date": "2023-09-01",
+      "year": 2023,
+      "type": "article",
+      "journal": "Korean Journal of Agricultural Science",
+      "source_type": "journal",
+      "authors": [
+        "Dae-Hyun Lee",
+        "Baek-Gyeom Sung",
+        "Seungwoo Kang",
+        "Soo‐Hyun Cho",
+        "Xiongzhe Han",
+        "Yeongho Kang",
+        "Chun-Gu Lee",
+        "Seung-Hwa Yu"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W4386026715",
+      "title": "Modeling of the control logic of a UASS based on coefficient of variation spraying distribution analysis in an indoor flight simulator",
+      "doi": "https://doi.org/10.3389/fpls.2023.1235548",
+      "date": "2023-08-21",
+      "year": 2023,
+      "type": "article",
+      "journal": "Frontiers in Plant Science",
+      "source_type": "journal",
+      "authors": [
+        "Adhitya Saiful Hanif",
+        "Xiongzhe Han",
+        "Seung-Hwa Yu",
+        "Cheolwoo Han",
+        "Sunwook Baek",
+        "Chun-Gu Lee",
+        "Dae-Hyun Lee",
+        "Yeong Ho Kang"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W4385978546",
+      "title": "Autonomous paddy field puddling and leveling operations based on full-coverage path generation and tracking",
+      "doi": "https://doi.org/10.1007/s11119-023-10066-0",
+      "date": "2023-08-18",
+      "year": 2023,
+      "type": "article",
+      "journal": "Precision Agriculture",
+      "source_type": "journal",
+      "authors": [
+        "Chan-Woo Jeon",
+        "Hak-Jin Kim",
+        "Changho Yun",
+        "Seung-Jin Park",
+        "Ye Been Hwang",
+        "Xiongzhe Han"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W4385794077",
+      "title": "Development, analysis, and verification of an intelligent auxiliary beekeeping device mounted on a crawler transporter",
+      "doi": "https://doi.org/10.1016/j.compag.2023.108148",
+      "date": "2023-08-13",
+      "year": 2023,
+      "type": "article",
+      "journal": "Computers and Electronics in Agriculture",
+      "source_type": "journal",
+      "authors": [
+        "Pingan Wang",
+        "Xiongzhe Han"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W4385659176",
+      "title": "A Study on Leveraging Unmanned Aerial Vehicle Collaborative Driving and Aerial Photography Systems to Improve the Accuracy of Crop Phenotyping",
+      "doi": "https://doi.org/10.3390/rs15153903",
+      "date": "2023-08-07",
+      "year": 2023,
+      "type": "article",
+      "journal": "Remote Sensing",
+      "source_type": "journal",
+      "authors": [
+        "Kangbeen Lee",
+        "Xiongzhe Han"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W4385478861",
+      "title": "Development of Garlic Superficial Injury Detection Model based on Hyperspectral Images and Logistic Regression Model",
+      "doi": "https://doi.org/10.5762/kais.2023.24.7.509",
+      "date": "2023-07-31",
+      "year": 2023,
+      "type": "article",
+      "journal": "Journal of the Korea Academia-Industrial cooperation Society",
+      "source_type": "journal",
+      "authors": [
+        "Pingan Wang",
+        "Xiongzhe Han"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W4310154428",
+      "title": "Plant Disease Diagnosis Using Deep Learning Based on Aerial Hyperspectral Images: A Review",
+      "doi": "https://doi.org/10.3390/rs14236031",
+      "date": "2022-11-28",
+      "year": 2022,
+      "type": "article",
+      "journal": "Remote Sensing",
+      "source_type": "journal",
+      "authors": [
+        "Lukas Wiku Kuswidiyanto",
+        "Hyun Ho Noh",
+        "Xiongzhe Han"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W4310153905",
+      "title": "Independent Control Spraying System for UAV-Based Precise Variable Sprayer: A Review",
+      "doi": "https://doi.org/10.3390/drones6120383",
+      "date": "2022-11-28",
+      "year": 2022,
+      "type": "article",
+      "journal": "Drones",
+      "source_type": "journal",
+      "authors": [
+        "Adhitya Saiful Hanif",
+        "Xiongzhe Han",
+        "Seung-Hwa Yu"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W4308998757",
+      "title": "Dynamic Beehive Detection and Tracking System Based on YOLO V5 and Unmanned Aerial Vehicle",
+      "doi": "https://doi.org/10.1007/s42853-022-00166-6",
+      "date": "2022-11-14",
+      "year": 2022,
+      "type": "article",
+      "journal": "Journal of Biosystems Engineering",
+      "source_type": "journal",
+      "authors": [
+        "Peng Gao",
+        "Kangbeen Lee",
+        "Lukas Wiku Kuswidiyanto",
+        "Seung-Hwa Yu",
+        "Kai Hu",
+        "Gaotian Liang",
+        "Yufeng Chen",
+        "Weixing Wang",
+        "Fei Liao",
+        "Yu Seok Jeong",
+        "Moon-Seok Jeon",
+        "Inchan Choi",
+        "Xiongzhe Han"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W4283753171",
+      "title": "Dynamics Simulation and Field Test Verification of Multi-Functional Beekeeping Loading Box Based on the Tracked Vehicle",
+      "doi": "https://doi.org/10.3390/app12136667",
+      "date": "2022-07-01",
+      "year": 2022,
+      "type": "article",
+      "journal": "Applied Sciences",
+      "source_type": "journal",
+      "authors": [
+        "Pingan Wang",
+        "Changyeun Mo",
+        "Su-bae Kim",
+        "Xiongzhe Han"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W4285194888",
+      "title": "Corn Goss’s Wilt Disease Assessment Based on UAV Imagery",
+      "doi": "https://doi.org/10.1007/978-981-19-2027-1_8",
+      "date": "2022-05-18",
+      "year": 2022,
+      "type": "book-chapter",
+      "journal": "Smart Agriculture",
+      "source_type": "book series",
+      "authors": [
+        "Anup Kumar Das",
+        "Jithin Jose Mathew",
+        "Zhao Zhang",
+        "Andrew J. Friskop",
+        "Yuxiang Huang",
+        "Paulo Flores",
+        "Xiongzhe Han"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W4226254063",
+      "title": "Application of Electrohydraulic Proportional Valve for Steering Improvement of an Autonomous Tractor",
+      "doi": "https://doi.org/10.1007/s42853-022-00137-x",
+      "date": "2022-04-11",
+      "year": 2022,
+      "type": "article",
+      "journal": "Journal of Biosystems Engineering",
+      "source_type": "journal",
+      "authors": [
+        "Changjoo Lee",
+        "Chan-Woo Jeon",
+        "Xiongzhe Han",
+        "Jung Hun Kim",
+        "Hak-Jin Kim"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W4220752238",
+      "title": "Enhancing Wheat Disease Diagnosis in a Greenhouse Using Image Deep Features and Parallel Feature Fusion",
+      "doi": "https://doi.org/10.3389/fpls.2022.834447",
+      "date": "2022-03-10",
+      "year": 2022,
+      "type": "article",
+      "journal": "Frontiers in Plant Science",
+      "source_type": "journal",
+      "authors": [
+        "Zhao Zhang",
+        "Paulo Flores",
+        "Andrew J. Friskop",
+        "Zhaohui Liu",
+        "Cannayen Igathinathane",
+        "Xiongzhe Han",
+        "Hyun Jeong Kim",
+        "N. Jahan",
+        "Jithin Jose Mathew",
+        "Siddenthi Shreya"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W4213323929",
+      "title": "Improved Position Estimation Algorithm of Agricultural Mobile Robots Based on Multisensor Fusion and Autoencoder Neural Network",
+      "doi": "https://doi.org/10.3390/s22041522",
+      "date": "2022-02-16",
+      "year": 2022,
+      "type": "article",
+      "journal": "Sensors",
+      "source_type": "journal",
+      "authors": [
+        "Peng Gao",
+        "Hyeonseung Lee",
+        "Chan-Woo Jeon",
+        "Changho Yun",
+        "Hak-Jin Kim",
+        "Weixing Wang",
+        "Gaotian Liang",
+        "Yufeng Chen",
+        "Zhao Zhang",
+        "Xiongzhe Han"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W4213176935",
+      "title": "Development of Multiple UAV Collaborative Driving Systems for Improving Field Phenotyping",
+      "doi": "https://doi.org/10.3390/s22041423",
+      "date": "2022-02-12",
+      "year": 2022,
+      "type": "article",
+      "journal": "Sensors",
+      "source_type": "journal",
+      "authors": [
+        "Hyeonseung Lee",
+        "Beom-Soo Shin",
+        "J. Alex Thomasson",
+        "Tianyi Wang",
+        "Zhao Zhang",
+        "Xiongzhe Han"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W4211050371",
+      "title": "Correction to: Development and Analysis of Multi-functional Beekeeping Loading Box Based on Electric Tracked Transport Vehicle",
+      "doi": "https://doi.org/10.1007/s42853-022-00131-3",
+      "date": "2022-02-11",
+      "year": 2022,
+      "type": "erratum",
+      "journal": "Journal of Biosystems Engineering",
+      "source_type": "journal",
+      "authors": [
+        "Pingan Wang",
+        "Xiongzhe Han",
+        "Youngsun Son",
+        "Changyeun Mo",
+        "Dong‐Won Kim",
+        "Subae Kim",
+        "Joonho Kim",
+        "Wonki Chung"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W4206057241",
+      "title": "Development and Analysis of Multi-functional Beekeeping Loading Box Based on Electric Tracked Transport Vehicle",
+      "doi": "https://doi.org/10.1007/s42853-021-00125-7",
+      "date": "2022-01-07",
+      "year": 2022,
+      "type": "article",
+      "journal": "Journal of Biosystems Engineering",
+      "source_type": "journal",
+      "authors": [
+        "Pingan Wang",
+        "Xiongzhe Han",
+        "Youngsun Son",
+        "Changyeun Mo",
+        "Dong-Won Kim",
+        "Subae Kim",
+        "Joonho Kim",
+        "Wonki Chung"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W4289450800",
+      "title": "Improvement of field phenotyping from synchronized multi-camera image collection based on multiple UAVs collaborative operation systems",
+      "doi": "https://doi.org/10.13031/aim.202200268",
+      "date": "2022-01-01",
+      "year": 2022,
+      "type": "conference-paper",
+      "journal": "2022 Houston, Texas July 17-20, 2022",
+      "source_type": "conference",
+      "authors": [
+        "Hyeonseung Lee",
+        "J. Alex Thomasson",
+        "Xiongzhe Han"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W4289450674",
+      "title": "Development of Automatic Recognition and Gripping System of Beekeeping Auxiliary Device Using Stereo Camera and Object Detection Algorithm",
+      "doi": "https://doi.org/10.13031/aim.202200356",
+      "date": "2022-01-01",
+      "year": 2022,
+      "type": "conference-paper",
+      "journal": "2022 Houston, Texas July 17-20, 2022",
+      "source_type": "conference",
+      "authors": [
+        "Pingan Wang",
+        "Lukas Wiku Kuswidiyanto",
+        "Adhitya Saiful Hanif",
+        "Changyeon Mo",
+        "Subae Kim",
+        "Xiongzhe Han"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W4200579766",
+      "title": "GIS-based volunteer cotton habitat prediction and plant-level detection with UAV remote sensing",
+      "doi": "https://doi.org/10.1016/j.compag.2021.106629",
+      "date": "2021-12-27",
+      "year": 2021,
+      "type": "article",
+      "journal": "Computers and Electronics in Agriculture",
+      "source_type": "journal",
+      "authors": [
+        "Tianyi Wang",
+        "Xiaohan Mei",
+        "J. Alex Thomasson",
+        "Chenghai Yang",
+        "Xiongzhe Han",
+        "Pappu Kumar Yadav",
+        "Yeyin Shi"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W4200556753",
+      "title": "Modeling for the Prediction of Soil Moisture in Litchi Orchard with Deep Long Short-Term Memory",
+      "doi": "https://doi.org/10.3390/agriculture12010025",
+      "date": "2021-12-27",
+      "year": 2021,
+      "type": "article",
+      "journal": "Agriculture",
+      "source_type": "journal",
+      "authors": [
+        "Peng Gao",
+        "Hongbin Qiu",
+        "Yubin Lan",
+        "Weixing Wang",
+        "Wadi Chen",
+        "Xiongzhe Han",
+        "Jianqiang Lu"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W3214779322",
+      "title": "Design and field testing of a polygonal paddy infield path planner for unmanned tillage operations",
+      "doi": "https://doi.org/10.1016/j.compag.2021.106567",
+      "date": "2021-11-19",
+      "year": 2021,
+      "type": "article",
+      "journal": "Computers and Electronics in Agriculture",
+      "source_type": "journal",
+      "authors": [
+        "Xiongzhe Han",
+        "Hak-Jin Kim",
+        "Chan-Woo Jeon",
+        "Hee Chang Moon",
+        "Jung Hun Kim",
+        "Il-Hwan Seo"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W3213362389",
+      "title": "An entry-exit path planner for an autonomous tractor in a paddy field",
+      "doi": "https://doi.org/10.1016/j.compag.2021.106548",
+      "date": "2021-11-16",
+      "year": 2021,
+      "type": "article",
+      "journal": "Computers and Electronics in Agriculture",
+      "source_type": "journal",
+      "authors": [
+        "Chan-Woo Jeon",
+        "Hak-Jin Kim",
+        "Changho Yun",
+        "Min-Seok Gang",
+        "Xiongzhe Han"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W3211998643",
+      "title": "Simulating Canopy Temperature Using a Random Forest Model to Calculate the Crop Water Stress Index of Chinese Brassica",
+      "doi": "https://doi.org/10.3390/agronomy11112244",
+      "date": "2021-11-05",
+      "year": 2021,
+      "type": "article",
+      "journal": "Agronomy",
+      "source_type": "journal",
+      "authors": [
+        "Mingxin Yang",
+        "Peng Fei Gao",
+        "Ping Zhou",
+        "Jiaxing Xie",
+        "Daozong Sun",
+        "Xiongzhe Han",
+        "Weixing Wang"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W3211313610",
+      "title": "Predicting the Photosynthetic Rate of Chinese Brassica Using Deep Learning Methods",
+      "doi": "https://doi.org/10.3390/agronomy11112145",
+      "date": "2021-10-26",
+      "year": 2021,
+      "type": "article",
+      "journal": "Agronomy",
+      "source_type": "journal",
+      "authors": [
+        "Peng Fei Gao",
+        "Jiaxing Xie",
+        "Mingxin Yang",
+        "Ping Zhou",
+        "Gaotian Liang",
+        "Yufeng Chen",
+        "Daozong Sun",
+        "Xiongzhe Han",
+        "Weixing Wang"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W3207466907",
+      "title": "A Laser Irradiation Method for Controlling Pieris rapae Larvae",
+      "doi": "https://doi.org/10.3390/app11209533",
+      "date": "2021-10-14",
+      "year": 2021,
+      "type": "article",
+      "journal": "Applied Sciences",
+      "source_type": "journal",
+      "authors": [
+        "Yajun Li",
+        "Yang Xiang",
+        "Zhongxia Yang",
+        "Xiongzhe Han",
+        "Jiewen Lin",
+        "Zhengfang Hu"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W3196332255",
+      "title": "Classification of Vocalization Recordings of Laying Hens and Cattle Using Convolutional Neural Network Models",
+      "doi": "https://doi.org/10.1007/s42853-021-00101-1",
+      "date": "2021-08-27",
+      "year": 2021,
+      "type": "article",
+      "journal": "Journal of Biosystems Engineering",
+      "source_type": "journal",
+      "authors": [
+        "Dae-Hyun Jung",
+        "Na Yeon Kim",
+        "Sang Ho Moon",
+        "Hyoung Seok Kim",
+        "Taek Sung Lee",
+        "Jung‐Seok Yang",
+        "Ju Young Lee",
+        "Xiongzhe Han",
+        "Soo Hyun Park"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W3181612617",
+      "title": "Improved Soil Moisture and Electrical Conductivity Prediction of Citrus Orchards Based on IoT Using Deep Bidirectional LSTM",
+      "doi": "https://doi.org/10.3390/agriculture11070635",
+      "date": "2021-07-07",
+      "year": 2021,
+      "type": "article",
+      "journal": "Agriculture",
+      "source_type": "journal",
+      "authors": [
+        "Peng Fei Gao",
+        "Jiaxing Xie",
+        "Mingxin Yang",
+        "Ping Zhou",
+        "Wenbin Chen",
+        "Gaotian Liang",
+        "Yufeng Chen",
+        "Xiongzhe Han",
+        "Weixing Wang"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W3172015647",
+      "title": "Design and validation testing of a complete paddy field-coverage path planner for a fully autonomous tillage tractor",
+      "doi": "https://doi.org/10.1016/j.biosystemseng.2021.05.008",
+      "date": "2021-06-05",
+      "year": 2021,
+      "type": "article",
+      "journal": "Biosystems Engineering",
+      "source_type": "journal",
+      "authors": [
+        "Chan-Woo Jeon",
+        "Hak-Jin Kim",
+        "Changho Yun",
+        "Xiongzhe Han",
+        "Jung Hun Kim"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W3159606890",
+      "title": "A model for phenotyping crop fractional vegetation cover using imagery from unmanned aerial vehicles",
+      "doi": "https://doi.org/10.1093/jxb/erab194",
+      "date": "2021-05-08",
+      "year": 2021,
+      "type": "article",
+      "journal": "Journal of Experimental Botany",
+      "source_type": "journal",
+      "authors": [
+        "Liang Wan",
+        "Jiangpeng Zhu",
+        "Xiaoyue Du",
+        "Jiafei Zhang",
+        "Xiongzhe Han",
+        "Weijun Zhou",
+        "Xiaopeng Li",
+        "Jianli Liu",
+        "Fei Liang",
+        "Yong He",
+        "Haiyan Cen"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W3155447460",
+      "title": "A collaborative operation system of autonomous unmanned aerial vehicles for field phenotyping in farm fields",
+      "doi": "https://doi.org/10.1117/12.2585866",
+      "date": "2021-04-09",
+      "year": 2021,
+      "type": "conference-paper",
+      "journal": null,
+      "source_type": null,
+      "authors": [
+        "Hyeonseung Lee",
+        "Beom-Soo Shin",
+        "J. Alex Thomasson",
+        "Xiongzhe Han"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W3203584584",
+      "title": "Crop FVC retrieval v1",
+      "doi": "https://doi.org/10.17504/protocols.io.btmynk7w",
+      "date": "2021-03-25",
+      "year": 2021,
+      "type": "preprint",
+      "journal": null,
+      "source_type": null,
+      "authors": [
+        "Liang Wan",
+        "Jiangpeng Zhu",
+        "Xiaoyue Du",
+        "Jiafei Zhang",
+        "Xiongzhe Han",
+        "Weijun Zhou",
+        "Xiaopeng Li",
+        "Jianli Liu",
+        "Fei Liang",
+        "Yong He",
+        "Haiyan Cen"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W3112025419",
+      "title": "Field-Based Calibration of Unmanned Aerial Vehicle Thermal Infrared Imagery with Temperature-Controlled References",
+      "doi": "https://doi.org/10.3390/s20247098",
+      "date": "2020-12-11",
+      "year": 2020,
+      "type": "article",
+      "journal": "Sensors",
+      "source_type": "journal",
+      "authors": [
+        "Xiongzhe Han",
+        "J. Alex Thomasson",
+        "Vaishali Swaminathan",
+        "Tianyi Wang",
+        "Jeffrey Siegfried",
+        "Rahul Raman",
+        "Nithya Rajan",
+        "Haly L. Neely"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W3084935374",
+      "title": "Unmanned aerial vehicle remote sensing to delineate cotton root rot",
+      "doi": "https://doi.org/10.1117/1.jrs.14.034522",
+      "date": "2020-09-11",
+      "year": 2020,
+      "type": "article",
+      "journal": "Journal of Applied Remote Sensing",
+      "source_type": "journal",
+      "authors": [
+        "Tianyi Wang",
+        "J. Alex Thomasson",
+        "Chenghai Yang",
+        "Thomas Isakeit",
+        "Robert Loring Nichols",
+        "Ryan Collett",
+        "Xiongzhe Han",
+        "Cody Bagnall"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W3021809616",
+      "title": "The future of cooperative air and ground phenotyping",
+      "doi": "https://doi.org/10.1117/12.2564696",
+      "date": "2020-04-28",
+      "year": 2020,
+      "type": "conference-paper",
+      "journal": "Autonomous Air and Ground Sensing Systems for Agricultural Optimization and Phenotyping",
+      "source_type": "conference",
+      "authors": [
+        "J. Alex Thomasson",
+        "Xiongzhe Han"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W3017686647",
+      "title": "Autonomous mobile ground control point for accurate UAV remote sensing in agriculture (Conference Presentation)",
+      "doi": "https://doi.org/10.1117/12.2558249",
+      "date": "2020-04-27",
+      "year": 2020,
+      "type": "conference-paper",
+      "journal": "Autonomous Air and Ground Sensing Systems for Agricultural Optimization and Phenotyping",
+      "source_type": "conference",
+      "authors": [
+        "Xiongzhe Han",
+        "J. Alex Thomasson",
+        "Tianyi Wang",
+        "Vaishali Swaminathan"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W3009957275",
+      "title": "Autonomous Mobile Ground Control Point Improves Accuracy of Agricultural Remote Sensing through Collaboration with UAV",
+      "doi": "https://doi.org/10.3390/inventions5010012",
+      "date": "2020-03-02",
+      "year": 2020,
+      "type": "article",
+      "journal": "Inventions",
+      "source_type": "journal",
+      "authors": [
+        "Xiongzhe Han",
+        "J. Alex Thomasson",
+        "Tianyi Wang",
+        "Vaishali Swaminathan"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W3163178423",
+      "title": "Application of infield path planner with optimal track sequence for land preparation autonomous tractor in rectangular paddy field",
+      "doi": null,
+      "date": "2020-01-01",
+      "year": 2020,
+      "type": "conference-paper",
+      "journal": "한국농업기계학회 학술발표논문집",
+      "source_type": "conference",
+      "authors": [
+        "Chang‐Ho Yun",
+        "Min-Seok Gang",
+        "Xiongzhe Han"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W3041541728",
+      "title": "Volunteer Cotton Habitat Prediction Model and Detection with UAV Remote Sensing",
+      "doi": "https://doi.org/10.13031/aim.202000219",
+      "date": "2020-01-01",
+      "year": 2020,
+      "type": "conference-paper",
+      "journal": "ASABE Annual International Meeting",
+      "source_type": "conference",
+      "authors": [
+        "Tianyi Wang",
+        "Xiaohan Mei",
+        "J. Alex Thomasson",
+        "Xiongzhe Han",
+        "Pappu Kumar Yadav"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W2984161563",
+      "title": "Simulation Study to Develop Implement Control and Headland Turning Algorithms for Autonomous Tillage Operations",
+      "doi": "https://doi.org/10.1007/s42853-019-00035-9",
+      "date": "2019-11-13",
+      "year": 2019,
+      "type": "article",
+      "journal": "Journal of Biosystems Engineering",
+      "source_type": "journal",
+      "authors": [
+        "Xiongzhe Han",
+        "Hak-Jin Kim",
+        "Chan-Woo Jeon",
+        "Jung Hun Kim"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W2956111386",
+      "title": "Multifunctional Ground Control Points with a Wireless Network for Communication with a UAV",
+      "doi": "https://doi.org/10.3390/s19132852",
+      "date": "2019-06-27",
+      "year": 2019,
+      "type": "article",
+      "journal": "Sensors",
+      "source_type": "journal",
+      "authors": [
+        "Xiongzhe Han",
+        "J. Alex Thomasson",
+        "Yang Hui Xiang",
+        "Hussein Gharakhani",
+        "Pappu Yadav",
+        "William L. Rooney"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W2946016183",
+      "title": "Coordination and control for automatic mobile ground control points in agricultural remote sensing",
+      "doi": "https://doi.org/10.1117/12.2518260",
+      "date": "2019-05-14",
+      "year": 2019,
+      "type": "conference-paper",
+      "journal": "Autonomous Air and Ground Sensing Systems for Agricultural Optimization and Phenotyping",
+      "source_type": "conference",
+      "authors": [
+        "Xiongzhe Han",
+        "J. Alex Thomasson"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W2945691993",
+      "title": "UAV data reliability improvements based on multifunctional GCPs",
+      "doi": "https://doi.org/10.1117/12.2518541",
+      "date": "2019-05-14",
+      "year": 2019,
+      "type": "conference-paper",
+      "journal": "Autonomous Air and Ground Sensing Systems for Agricultural Optimization and Phenotyping",
+      "source_type": "conference",
+      "authors": [
+        "J. Alex Thomasson",
+        "Xiongzhe Han",
+        "G. Cody Bagnall",
+        "Chao Sima",
+        "Yeyin Shi",
+        "William L. Rooney",
+        "Chenghai Yang",
+        "Jinha Jung",
+        "Anjin Chang"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W2968195621",
+      "title": "Calibrating UAV-Based Thermal Remote-Sensing Images of Crops with Temperature Controlled References",
+      "doi": "https://doi.org/10.13031/aim.201900662",
+      "date": "2019-01-01",
+      "year": 2019,
+      "type": "conference-paper",
+      "journal": "2019 Boston, Massachusetts July 7- July 10, 2019",
+      "source_type": "conference",
+      "authors": [
+        "Xiongzhe Han",
+        "J. Alex Thomasson",
+        "Jeffrey Siegfried",
+        "Rahul Raman",
+        "Nithya Rajan",
+        "Haly L. Neely"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W2901528449",
+      "title": "Measurement and Calibration of Plant-Height from Fixed-Wing UAV Images",
+      "doi": "https://doi.org/10.3390/s18124092",
+      "date": "2018-11-22",
+      "year": 2018,
+      "type": "article",
+      "journal": "Sensors",
+      "source_type": "journal",
+      "authors": [
+        "Xiongzhe Han",
+        "J. Alex Thomasson",
+        "G. Cody Bagnall",
+        "Nicholas Ace Pugh",
+        "David W. Horne",
+        "William L. Rooney",
+        "Jinha Jung",
+        "Anjin Chang",
+        "Lonesome Malambo",
+        "Sorin Popescu",
+        "Ian T. Gates",
+        "Dale A. Cope"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W2900553792",
+      "title": "Application of a 3D tractor-driving simulator for slip estimation-based path-tracking control of auto-guided tillage operation",
+      "doi": "https://doi.org/10.1016/j.biosystemseng.2018.11.003",
+      "date": "2018-11-22",
+      "year": 2018,
+      "type": "article",
+      "journal": "Biosystems Engineering",
+      "source_type": "journal",
+      "authors": [
+        "Xiongzhe Han",
+        "Hak-Jin Kim",
+        "Chan-Woo Jeon",
+        "Hee Chang Moon",
+        "Jung Hun Kim",
+        "Sang Yup Yi"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W2899294079",
+      "title": "Estimation of plant health in a sorghum field infected with anthracnose using a fixed-wing unmanned aerial system",
+      "doi": "https://doi.org/10.1080/15427528.2018.1535462",
+      "date": "2018-10-29",
+      "year": 2018,
+      "type": "article",
+      "journal": "Journal of Crop Improvement",
+      "source_type": "journal",
+      "authors": [
+        "Nicholas Ace Pugh",
+        "Xiongzhe Han",
+        "S. Delroy Collins",
+        "J. Alex Thomasson",
+        "Dale A. Cope",
+        "Anjin Chang",
+        "Jinha Jung",
+        "Thomas Isakeit",
+        "Louis Kajac Prom",
+        "Geraldo Carvalho",
+        "Ian T. Gates",
+        "Andrew Vree",
+        "G. Cody Bagnall",
+        "William L. Rooney"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W2803139021",
+      "title": "Calibrated plant height estimates with structure from motion from fixed-wing UAV images",
+      "doi": "https://doi.org/10.1117/12.2305746",
+      "date": "2018-05-15",
+      "year": 2018,
+      "type": "conference-paper",
+      "journal": "Autonomous Air and Ground Sensing Systems for Agricultural Optimization and Phenotyping",
+      "source_type": "conference",
+      "authors": [
+        "Xiongzhe Han",
+        "J. Alex Thomasson",
+        "Cody Bagnall",
+        "William L. Rooney",
+        "Nicholas Ace Pugh",
+        "David W. Horne",
+        "Lonesome Malambo",
+        "Jinha Jung",
+        "Anjin Chang",
+        "Dale A. Cope"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W2887082289",
+      "title": "Multifunctional Ground Control Points based on Wireless System Network for UAS Application",
+      "doi": "https://doi.org/10.13031/aim.201800308",
+      "date": "2018-01-01",
+      "year": 2018,
+      "type": "conference-paper",
+      "journal": "2018 Detroit, Michigan July 29 - August 1, 2018",
+      "source_type": "conference",
+      "authors": [
+        "Xiongzhe Han",
+        "J. Alex Thomasson",
+        "Yang Hui Xiang"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W2752366904",
+      "title": "Electro-Hydraulic Steering Control System for Automated Steering of an Agricultural Tractor",
+      "doi": "https://doi.org/10.13031/aim.201701300",
+      "date": "2017-01-01",
+      "year": 2017,
+      "type": "conference-paper",
+      "journal": "2017 Spokane, Washington July 16 - July 19, 2017",
+      "source_type": "conference",
+      "authors": [
+        "Chang-Joo Lee",
+        "Chan-Woo Jeon",
+        "Xiongzhe Han",
+        "Jung‐Hoon Kim",
+        "Hak-Jin Kim"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W2212304707",
+      "title": "Auto-Guidance System for Tillage Tractor",
+      "doi": null,
+      "date": "2013-10-01",
+      "year": 2013,
+      "type": "conference-paper",
+      "journal": "제어로봇시스템학회 국제학술대회 논문집",
+      "source_type": "conference",
+      "authors": [
+        "HeeChang-Moon",
+        "HoonJe-Woo",
+        "Xiongzhe Han",
+        "HakJin-Kim",
+        "JungHun-Kim",
+        "YoungJoo-Kim",
+        "JoongEup-Kye"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W2085473972",
+      "title": "Development of a Path Generation and Tracking Algorithm for a Korean Auto-guidance Tillage Tractor",
+      "doi": "https://doi.org/10.5307/jbe.2013.38.1.001",
+      "date": "2013-03-01",
+      "year": 2013,
+      "type": "article",
+      "journal": "Journal of Biosystems Engineering",
+      "source_type": "journal",
+      "authors": [
+        "Xiongzhe Han",
+        "Hak-Jin Kim",
+        "Heechang Moon",
+        "Hoon-Je Woo",
+        "Jung-Hun Kim",
+        "Young‐Joo Kim"
+      ],
+      "is_retracted": false
+    },
+    {
+      "id": "https://openalex.org/W2093781255",
+      "title": "Development of Path Generation Algorithms for Korean Auto-guidance Tillage Tractor",
+      "doi": "https://doi.org/10.13031/2013.41991",
+      "date": "2012-01-01",
+      "year": 2012,
+      "type": "conference-paper",
+      "journal": "2012 Dallas, Texas, July 29 - August 1, 2012",
+      "source_type": "conference",
+      "authors": [
+        "Xiongzhe Han",
+        "Hak-Jin Kim",
+        "Heechang Moon",
+        "Young-Sun Kang",
+        "Junghun Kim",
+        "Youngjoo Kim"
+      ],
+      "is_retracted": false
+    }
+  ]
+}

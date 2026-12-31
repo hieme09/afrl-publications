@@ -1,0 +1,118 @@
+name: Update AFRL Publications
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 0 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: afrl-publications-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch OpenAlex publications
+        env:
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+          from urllib.parse import urlencode
+          from urllib.request import urlopen
+          from urllib.error import HTTPError
+
+          key = os.environ.get("OPENALEX_API_KEY")
+          if not key:
+              raise SystemExit("OPENALEX_API_KEY is missing.")
+
+          author_id = "A5088800206"
+          cursor = "*"
+          works = {}
+          expected = None
+
+          while cursor:
+              params = {
+                  "filter": f"author.id:{author_id}",
+                  "sort": "publication_date:desc",
+                  "per_page": 100,
+                  "cursor": cursor,
+                  "select": "id,display_name,doi,publication_date,publication_year,type,primary_location,authorships,is_retracted",
+                  "api_key": key,
+              }
+
+              url = "https://api.openalex.org/works?" + urlencode(params)
+              try:
+                  with urlopen(url, timeout=60) as response:
+                      data = json.load(response)
+              except HTTPError as exc:
+                  raise SystemExit(f"OpenAlex HTTP error: {exc.code}") from None
+              except Exception:
+                  raise SystemExit("OpenAlex request failed. Previous data retained.") from None
+
+              meta = data["meta"]
+              if expected is None:
+                  expected = meta["count"]
+
+              for work in data["results"]:
+                  location = work.get("primary_location") or {}
+                  source = location.get("source") or {}
+                  authors = [
+                      a["author"]["display_name"]
+                      for a in work.get("authorships", [])
+                      if a.get("author") and a["author"].get("display_name")
+                  ]
+                  works[work["id"]] = {
+                      "id": work["id"],
+                      "title": work.get("display_name"),
+                      "doi": work.get("doi"),
+                      "date": work.get("publication_date"),
+                      "year": work.get("publication_year"),
+                      "type": work.get("type"),
+                      "journal": source.get("display_name"),
+                      "source_type": source.get("type"),
+                      "authors": authors,
+                      "is_retracted": work.get("is_retracted"),
+                  }
+
+              next_cursor = meta.get("next_cursor")
+              if not data["results"] or not next_cursor or next_cursor == cursor:
+                  break
+              cursor = next_cursor
+
+          if not works or len(works) != expected:
+              raise SystemExit("Empty or incomplete response. Previous data retained.")
+
+          records = sorted(works.values(), key=lambda w: (w["date"] or "", w["id"]), reverse=True)
+          output = {
+              "author_id": author_id,
+              "source": "OpenAlex",
+              "count": len(records),
+              "works": records,
+          }
+          path = Path("publications.json")
+          tmp = path.with_suffix(".tmp")
+          tmp.write_text(json.dumps(output, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+          tmp.replace(path)
+          print(f"Collected {len(records)} research records.")
+          PY
+
+      - name: Save updated JSON
+        run: |
+          git add publications.json
+          if git diff --cached --quiet; then
+            echo "No publication changes."
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Update publication data"
+            git push
+          fi
